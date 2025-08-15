@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Harish Gannepureddy – ADAS Engineer Portfolio</title>
+  <meta name="description" content="Portfolio of Harish Gannepureddy – ADAS Development Engineer specializing in validation and system integration in modern E/E architectures." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Smooth anchor scrolling */
+    html { scroll-behavior: smooth; }
+    /* Card hover */
+    .card { transition: transform .2s ease, box-shadow .2s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,0,0,.15); }
+  </style>
+</head>
+<body class="bg-neutral-950 text-neutral-100 antialiased">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 backdrop-blur bg-neutral-950/70 border-b border-neutral-800">
+    <nav class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#home" class="font-semibold tracking-tight text-white">Harish Gannepureddy</a>
+      <ul class="hidden md:flex gap-6 text-sm text-neutral-300">
+        <li><a class="hover:text-white" href="#about">About</a></li>
+        <li><a class="hover:text-white" href="#experience">Experience</a></li>
+        <li><a class="hover:text-white" href="#projects">Projects</a></li>
+        <li><a class="hover:text-white" href="#skills">Skills</a></li>
+        <li><a class="hover:text-white" href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="md:inline-block hidden px-3 py-2 rounded-2xl bg-red-600 hover:bg-red-500 text-sm font-medium">Hire Me</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-b from-red-600/10 via-transparent to-transparent"></div>
+    <div class="max-w-6xl mx-auto px-4 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+          ADAS Development Engineer
+        </h1>
+        <p class="mt-4 text-neutral-300 text-lg">
+          I integrate and validate advanced driver‑assistance functions in modern E/E architectures — with a focus on system integration, diagnostics, and quality.
+        </p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#projects" class="px-4 py-2 rounded-2xl bg-white text-neutral-900 font-medium">View Projects</a>
+          <a href="mailto:your.email@example.com" class="px-4 py-2 rounded-2xl border border-neutral-700 hover:border-neutral-500">Email Me</a>
+          <a href="#" class="px-4 py-2 rounded-2xl border border-neutral-700 hover:border-neutral-500">Download CV</a>
+        </div>
+        <p class="mt-3 text-xs text-neutral-400">Ingolstadt, Germany • Open to roles in ADAS Validation & System Integration</p>
+      </div>
+      <div class="md:justify-self-end">
+        <div class="w-full h-64 md:h-80 rounded-3xl border border-neutral-800 bg-gradient-to-br from-neutral-900 to-neutral-800 flex items-center justify-center">
+          <span class="text-neutral-400">Add your headshot or a tech image here</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="max-w-6xl mx-auto px-4 py-16">
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="md:col-span-2">
+        <h2 class="text-2xl font-semibold">About Me</h2>
+        <p class="mt-4 text-neutral-300">
+          I’m Harish, an ADAS Development Engineer at Netcom Group S.p.A (since Oct 2023), working on integrating ADAS functions into new E/E architectures for Audi projects. Previously, I supported autonomous shuttle deployments at Easymile GmbH and built a sensor‑driven ROS interface during my master’s.
+        </p>
+        <p class="mt-4 text-neutral-300">
+          I thrive at the interface of software and hardware: diagnostics (ODIS), bus communications (CAN, FlexRay, Automotive Ethernet), and validation. I’m also a lifelong racing fan and keen to contribute to motorsport technology.
+        </p>
+      </div>
+      <div class="space-y-3">
+        <div class="p-4 rounded-2xl border border-neutral-800 bg-neutral-900/40">
+          <p class="text-sm text-neutral-400">Current Role</p>
+          <p class="font-medium">ADAS Development Engineer • Netcom Group S.p.A</p>
+          <p class="text-sm text-neutral-400">Oct 2023 – Present</p>
+        </div>
+        <div class="p-4 rounded-2xl border border-neutral-800 bg-neutral-900/40">
+          <p class="text-sm text-neutral-400">Location</p>
+          <p class="font-medium">Ingolstadt, Germany</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="bg-neutral-900/30 border-y border-neutral-800">
+    <div class="max-w-6xl mx-auto px-4 py-16">
+      <h2 class="text-2xl font-semibold">Experience</h2>
+      <div class="mt-8 grid md:grid-cols-2 gap-6">
+        <article class="card p-6 rounded-2xl border border-neutral-800 bg-neutral-900/40">
+          <header class="flex items-center justify-between">
+            <h3 class="font-semibold">Netcom Group S.p.A → Audi Projects</h3>
+            <span class="text-xs text-neutral-400">Oct 2023 – Present</span>
+          </header>
+          <p class="mt-3 text-neutral-300">ADAS Development Engineer</p>
+          <ul class="mt-4 list-disc list-inside text-neutral-300 space-y-2 text-sm">
+            <li>Integrated ADAS features into new E/E architecture; ensured compatibility across CAN, FlexRay & Automotive Ethernet.</li>
+            <li>Validated end‑to‑end functions and diagnostics using ODIS and CANalyzer.</li>
+            <li>Collaborated with cross‑functional teams to resolve integration defects and improve system reliability.</li>
+          </ul>
+          <p class="mt-4 text-xs text-neutral-400">Tools: CANalyzer, ODIS, DOORS • Buses: CAN, FlexRay, Automotive Ethernet</p>
+        </article>
+        <article class="card p-6 rounded-2xl border border-neutral-800 bg-neutral-900/40">
+          <header class="flex items-center justify-between">
+            <h3 class="font-semibold">Easymile GmbH</h3>
+            <span class="text-xs text-neutral-400">—</span>
+          </header>
+          <p class="mt-3 text-neutral-300">Deployment Engineer (Autonomous Vehicles)</p>
+          <ul class="mt-4 list-disc list-inside text-neutral-300 space-y-2 text-sm">
+            <li>Supported autonomous shuttle deployments, system bring‑up, and safety validations.</li>
+            <li>Performed vehicle diagnostics and sensor calibrations in field environments.</li>
+          </ul>
+        </article>
+        <article class="card p-6 rounded-2xl border border-neutral-800 bg-neutral-900/40">
+          <header class="flex items-center justify-between">
+            <h3 class="font-semibold">Master’s Thesis</h3>
+            <span class="text-xs text-neutral-400">—</span>
+          </header>
+          <p class="mt-3 text-neutral-300">Sensor‑driven ROS Interface for Autonomous Mobile Robots</p>
+          <ul class="mt-4 list-disc list-inside text-neutral-300 space-y-2 text-sm">
+            <li>Designed a ROS interface integrating multi‑sensor data for perception and control.</li>
+            <li>Built testing harnesses and validation pipelines to benchmark performance.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="max-w-6xl mx-auto px-4 py-16">
+    <div class="flex items-end justify-between gap-4">
+      <h2 class="text-2xl font-semibold">Selected Projects</h2>
+      <a href="#" class="text-sm text-neutral-400 hover:text-white">View all</a>
+    </div>
+    <div class="mt-8 grid md:grid-cols-3 gap-6">
+      <article class="card p-6 rounded-2xl border border-neutral-800 bg-neutral-900/40">
+        <h3 class="font-semibold">ADAS Integration in New E/E Architecture (Audi)</h3>
+        <p class="mt-2 text-neutral-300 text-sm">Led integration & validation of ADAS features across CAN/FlexRay/Ethernet; reduced defect leakage via improved diagnostics coverage.</p>
+        <ul class="mt-3 text-sm text-neutral-400 list-disc list-inside space-y-1">
+          <li>Role: System Integration & Validation</li>
+          <li>Tools: CANalyzer, ODIS, DOORS</li>
+        </ul>
+      </article>
+      <article class="card p-6 rounded-2xl border border-neutral-800 bg-neutral-900/40">
+        <h3 class="font-semibold">Autonomous Shuttle Deployment</h3>
+        <p class="mt-2 text-neutral-300 text-sm">Supported field deployment, calibration, and safety checks for autonomous shuttles in mixed traffic environments.</p>
+        <ul class="mt-3 text-sm text-neutral-400 list-disc list-inside space-y-1">
+          <li>Role: Deployment Engineer</li>
+          <li>Focus: Bring‑up, Diagnostics, Safety</li>
+        </ul>
+      </article>
+      <article class="card p-6 rounded-2xl border border-neutral-800 bg-neutral-900/40">
+        <h3 class="font-semibold">Sensor‑Driven ROS Interface</h3>
+        <p class="mt-2 text-neutral-300 text-sm">Created a modular ROS interface to fuse sensor streams and expose robust control topics for AMRs.</p>
+        <ul class="mt-3 text-sm text-neutral-400 list-disc list-inside space-y-1">
+          <li>Stack: ROS, C++/Python</li>
+          <li>Outcome: Faster prototyping & testing</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="bg-neutral-900/30 border-y border-neutral-800">
+    <div class="max-w-6xl mx-auto px-4 py-16">
+      <h2 class="text-2xl font-semibold">Skills & Tools</h2>
+      <div class="mt-6 flex flex-wrap gap-2">
+        <!-- Keep Matlab/Simulink out per preference -->
+        <span class="px-3 py-1 rounded-full bg-neutral-800 text-sm">ADAS</span>
+        <span class="px-3 py-1 rounded-full bg-neutral-800 text-sm">System Integration</span>
+        <span class="px-3 py-1 rounded-full bg-neutral-800 text-sm">Validation</span>
+        <span class="px-3 py-1 rounded-full bg-neutral-800 text-sm">Diagnostics (ODIS)</span>
+        <span class="px-3 py-1 rounded-full bg-neutral-800 text-sm">CANalyzer</span>
+        <span class="px-3 py-1 rounded-full bg-neutral-800 text-sm">DOORS</span>
+        <span class="px-3 py-1 rounded-full bg-neutral-800 text-sm">CAN</span>
+        <span class="px-3 py-1 rounded-full bg-neutral-800 text-sm">FlexRay</span>
+        <span class="px-3 py-1 rounded-full bg-neutral-800 text-sm">Automotive Ethernet</span>
+        <span class="px-3 py-1 rounded-full bg-neutral-800 text-sm">ROS</span>
+        <span class="px-3 py-1 rounded-full bg-neutral-800 text-sm">Python</span>
+      </div>
+      <p class="mt-4 text-neutral-400 text-sm">Focus areas: validation & system integration in E/E. Passion for motorsport technology.</p>
+    </div>
+  </section>
+
+  <!-- Racing passion -->
+  <section class="max-w-6xl mx-auto px-4 py-16">
+    <h2 class="text-2xl font-semibold">Racing & Formula 1</h2>
+    <p class="mt-4 text-neutral-300">I’m a huge fan of racing technology. I explore telemetry, control strategies, and vehicle dynamics out of personal interest. Looking to contribute these skills to motorsport programs.</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-neutral-900/30 border-t border-neutral-800">
+    <div class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-2xl font-semibold">Let’s Work Together</h2>
+        <p class="mt-4 text-neutral-300">Open to roles in ADAS validation, system integration, and autonomous systems. Based in Ingolstadt, Germany.</p>
+        <div class="mt-6 space-y-2 text-sm">
+          <p>Email: <a class="text-red-400 hover:text-red-300" href="mailto:your.email@example.com">your.email@example.com</a></p>
+          <p>LinkedIn: <a class="text-red-400 hover:text-red-300" href="#">linkedin.com/in/your-profile</a></p>
+          <p>GitHub: <a class="text-red-400 hover:text-red-300" href="#">github.com/your-handle</a></p>
+        </div>
+      </div>
+      <form class="card p-6 rounded-2xl border border-neutral-800 bg-neutral-900/40">
+        <label class="block text-sm text-neutral-300">Your Name</label>
+        <input class="mt-1 w-full px-3 py-2 rounded-xl bg-neutral-900 border border-neutral-800 focus:outline-none focus:ring-2 focus:ring-red-600" placeholder="Jane Doe" />
+        <label class="block text-sm text-neutral-300 mt-4">Your Email</label>
+        <input type="email" class="mt-1 w-full px-3 py-2 rounded-xl bg-neutral-900 border border-neutral-800 focus:outline-none focus:ring-2 focus:ring-red-600" placeholder="jane@example.com" />
+        <label class="block text-sm text-neutral-300 mt-4">Message</label>
+        <textarea rows="4" class="mt-1 w-full px-3 py-2 rounded-xl bg-neutral-900 border border-neutral-800 focus:outline-none focus:ring-2 focus:ring-red-600" placeholder="How can I help?"></textarea>
+        <button type="button" class="mt-4 px-4 py-2 rounded-2xl bg-red-600 hover:bg-red-500 font-medium">Send</button>
+        <p class="mt-2 text-xs text-neutral-500">(Demo form – wire up with Formspree/Netlify/Vercel when deployed.)</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="py-8 text-center text-xs text-neutral-500">
+    © <span id="year"></span> Harish Gannepureddy. Built with Tailwind.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
